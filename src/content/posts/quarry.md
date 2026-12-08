@@ -1,5 +1,7 @@
 ---
 title: "Quarry: Multiplayer Game with Perception-Based AI"
+previewImage: /images/quarry/gameplay.png
+previewAlt: First-person Quarry prototype with a handheld stats monitor and a nearby creature
 author: Nathan McMillan
 period: Summer 2026
 pubDatetime: 2026-11-26T00:00:00-05:00
@@ -17,7 +19,7 @@ description: >-
 timezone: America/New_York
 ---
 
-[Watch the Quarry gameplay demo](https://photos.google.com/share/AF1QipOjmjOu8Lw0qaUN0euibcecsNSI7MMTCBGKQdyoG-zoXTTtHaw7px3tIMQgURvJHQ?pli=1&key=Q3gwaUZtZ1YzX2dVUU9GUDRZRWxvS3ZnQ1JVSVRR)
+![Looping gameplay demo from Quarry](/images/quarry/gameplay-demo.gif)
 
 ## How the hunt works
 
@@ -26,3 +28,5 @@ I took inspiration from *Alien: Isolation* when designing two parts of the enemy
 ## Multiplayer and cave generation
 
 I built the multiplayer inventory system and used Unreal's replication system to keep gameplay and animations in sync across players' screens. I generated the cave environments with Unreal's Procedural Content Generation (PCG) framework and created models in Blender.
+
+![Generated cave tunnels in the Unreal Engine editor, with white spline paths tracing the tunnel layout.](/images/quarry/pcg-cave.png)
