@@ -19,7 +19,7 @@ description: >-
 timezone: America/New_York
 ---
 
-![Looping gameplay demo from Quarry](/images/quarry/gameplay-demo.gif)
+![Unreal Engine’s StateTree debugger showing a Quarry enemy waiting during a search.](/images/quarry/statetree-debug.png)
 
 ## How the hunt works
 
