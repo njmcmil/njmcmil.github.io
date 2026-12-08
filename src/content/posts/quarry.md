@@ -1,23 +1,28 @@
 ---
-title: Quarry
+title: "Quarry: Multiplayer Game with Perception-Based AI"
 author: Nathan McMillan
 period: Summer 2026
 pubDatetime: 2026-11-26T00:00:00-05:00
-featured: false
+featured: true
 draft: false
 tags:
   - project
   - Unreal Engine 5
   - AI Perception
+  - StateTree
   - PCG
   - Blender
 description: >-
-  Quarry is a multiplayer game set in procedurally generated caves. I built enemies that track players by sight and sound, then used Unreal Engine’s replication system to keep inventory, gameplay, and animations in sync across players’ screens.
+  In Quarry, enemies hunt players by sight and sound in procedurally generated caves. Inspired by Alien: Isolation, I built a dual-AI system in Unreal Engine 5 that controls the pace of the threat and how the hunter searches for players.
 timezone: America/New_York
 ---
 
-In Quarry, an enemy can use what it sees and hears to infer where a player is. I built the enemy logic with Unreal Engine's StateTree and AI Perception systems. Sight and sound supplied the cues, and the StateTree organized how the enemy responded to them.
+[Watch the Quarry gameplay demo](https://photos.google.com/share/AF1QipOjmjOu8Lw0qaUN0euibcecsNSI7MMTCBGKQdyoG-zoXTTtHaw7px3tIMQgURvJHQ?pli=1&key=Q3gwaUZtZ1YzX2dVUU9GUDRZRWxvS3ZnQ1JVSVRR)
 
-My multiplayer work included the inventory system and replication of gameplay and animations across players' clients. I also used procedural content generation to create caves and made models in Blender for the game.
+## How the hunt works
 
-[View the Quarry project media](https://photos.google.com/share/AF1QipOjmjOu8Lw0qaUN0euibcecsNSI7MMTCBGKQdyoG-zoXTTtHaw7px3tIMQgURvJHQ?key=Q3gwaUZtZ1YzX2dVUU9GUDRZRWxvS3ZnQ1JVSVRR)
+I took inspiration from *Alien: Isolation* when designing two parts of the enemy AI. One controls how much pressure the player is under during an encounter. The other handles the hunt itself. Unreal Engine 5's AI Perception supplies sight and sound cues, and StateTree controls how the hunter responds. As the search escalates, the hunter uses those cues to infer where a player might be.
+
+## Multiplayer and cave generation
+
+I built the multiplayer inventory system and used Unreal's replication system to keep gameplay and animations in sync across players' screens. I generated the cave environments with Unreal's Procedural Content Generation (PCG) framework and created models in Blender.
