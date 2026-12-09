@@ -1,7 +1,8 @@
 ---
 title: Adaptive Visual Inspection (AVI)
-previewImage: /images/avi/web-interface.png
-previewAlt: AVI inspection interface with engine-bay components outlined and labeled
+previewImage: /images/avi/research-poster.webp
+previewAlt: Adaptive Visual Inspection research poster showing detected vehicle parts and final evaluation results
+projectOrder: 1
 author: Nathan McMillan
 period: Fall 2026
 pubDatetime: 2026-11-26T00:00:00-05:00

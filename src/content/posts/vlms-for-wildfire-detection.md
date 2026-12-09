@@ -6,6 +6,7 @@ author: Nathan McMillan
 period: Spring 2026
 pubDatetime: 2026-11-26T00:00:00-05:00
 featured: true
+projectOrder: 3
 draft: false
 tags:
   - project

@@ -13,7 +13,7 @@ import Card from "@/components/Card.astro";
 // displays one post entry, including its linked title, date, and description
 import LinkButton from "@/components/LinkButton.astro";
 // reusable styled button
-import { getSortedPosts } from "@/utils/getSortedPosts";
+import { compareProjectOrder, getSortedPosts } from "@/utils/getSortedPosts";
 // project rules for which posts can appear and in what order
 import { useTranslations } from "@/i18n";
 // looks up interface labels in the selected language
@@ -28,7 +28,7 @@ const t = useTranslations(locale);
 const posts = await getCollection("posts");
 const sortedPosts = getSortedPosts(posts);
 const projects = sortedPosts.filter(({ data }) => data.tags.includes("project"));
-const featuredProjects = projects.filter(({ data }) => data.featured);
+const featuredProjects = projects.filter(({ data }) => data.featured).sort(compareProjectOrder);
 const experience = sortedPosts.filter(({ data }) => data.tags.includes("experience"));
 const skillScale = {
   Beginner: { steps: 1, color: "bg-rose-500" },

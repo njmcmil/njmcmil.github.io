@@ -1,6 +1,10 @@
 import type { CollectionEntry } from "astro:content";
 import { postFilter } from "./postFilter";
 
+export function compareProjectOrder(a: CollectionEntry<"posts">, b: CollectionEntry<"posts">) {
+  return (a.data.projectOrder ?? Number.MAX_SAFE_INTEGER) - (b.data.projectOrder ?? Number.MAX_SAFE_INTEGER);
+}
+
 /**
  * Returns posts that are eligible to be shown to users, sorted by “last updated”
  * descending (uses `modDatetime` when present, otherwise `pubDatetime`).

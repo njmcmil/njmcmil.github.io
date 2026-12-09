@@ -19,6 +19,7 @@ const posts = defineCollection({
       previewImage: z.string().optional(),
       previewAlt: z.string().optional(),
       featured: z.boolean().optional(),
+      projectOrder: z.number().int().positive().optional(),
       draft: z.boolean().optional(),
       tags: z.array(z.string()).default(["others"]),
       ogImage: image().or(z.string()).optional(),

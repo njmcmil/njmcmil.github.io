@@ -6,6 +6,7 @@ author: Nathan McMillan
 period: Summer 2025 – Present
 pubDatetime: 2026-11-26T00:00:00-05:00
 featured: true
+projectOrder: 4
 draft: false
 tags:
   - project
