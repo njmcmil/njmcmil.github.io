@@ -16,7 +16,7 @@ tags:
   - Docker
   - CI/CD
 description: >-
-  Drivers can redeem reward points for catalog items, and administrators can track accounts, points, and orders in one dashboard. I designed the React interface and Python API and set up automated checks for incoming requests.
+  Drivers can redeem reward points for catalog items, and administrators can track accounts, points, and orders in one dashboard. I designed the React interface and Python REST API, configured automated deployments, and wrote API tests for input validation.
 timezone: America/New_York
 ---
 

@@ -73,12 +73,9 @@ const homePath = getRelativeLocaleUrl(locale, "");
           <section class="panel">
             <h2>About me</h2>
             <p class="mt-4 leading-relaxed">
-              CS senior at Clemson University (graduating Dec 2026) bridging the gap
-              between machine learning research and production software. From
-              TensorRT-accelerated computer vision on NVIDIA H200 GPUs and sub-250ms
-              Vision-Language-Action robotics to full-stack cloud platforms in
-              Python, Rust, C++, and TypeScript, I build systems engineered for
-              speed, reliability, and scale.
+              I'm a computer science senior at Clemson University with a minor in artificial
+              intelligence. I build software for automotive inspection, evaluate robot
+              policies in simulation, and develop cloud services for web applications.
             </p>
           </section>
           <section id="featured" class="panel">
@@ -98,6 +95,13 @@ const homePath = getRelativeLocaleUrl(locale, "");
             <ul class="divide-y divide-border">
               {experience.map(entry => <Card variant="h3" {...entry} />)}
             </ul>
+          </section>
+          <section id="resume" class="panel">
+            <h2>Résumé</h2>
+            <div class="mt-4 flex flex-wrap gap-x-6 gap-y-3">
+              <a class="font-medium underline underline-offset-4" href="/nathan-mcmillan-resume.pdf">View résumé (PDF)</a>
+              <a class="font-medium underline underline-offset-4" href="/nathan-mcmillan-resume.pdf" download="Nathan McMillan Resume.pdf">Download PDF</a>
+            </div>
           </section>
           <section id="skills" class="panel">
             <h2>Programming Skills</h2>

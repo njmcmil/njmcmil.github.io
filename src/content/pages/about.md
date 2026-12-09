@@ -5,7 +5,7 @@ description: My background in computer science, automotive inspection research, 
 
 I'm Nathan McMillan, a computer science senior at Clemson University with a minor in artificial intelligence. I expect to graduate in December 2026.
 
-At Clemson's AutoAI Research Laboratory, I work on visual inspection of engine bays. I built a prototype that lets a language-model agent use an object detector, and I trained the detector locally so the inspection images could stay on the machine. [Read about the inspection prototype](/posts/portfolio-website-development/).
+At Clemson's AutoAI Research Laboratory, I built software that helps inspectors locate engine-bay components and outline exterior parts. I connected the inspection models to a JavaScript interface through a Rust/Python coordinator. [Explore the AVI demo and research results](/posts/portfolio-website-development/).
 
 Before joining the lab, I interned with Clemson Computing & Information Technology. I installed classroom equipment and worked with the network and systems teams to trace audiovisual and connectivity problems.
 

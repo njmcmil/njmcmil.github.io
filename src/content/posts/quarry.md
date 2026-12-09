@@ -27,6 +27,6 @@ I took inspiration from *Alien: Isolation* when designing two parts of the enemy
 
 ## Multiplayer and cave generation
 
-I built the multiplayer inventory system and used Unreal's replication system to keep gameplay and animations in sync across players' screens. I generated the cave environments with Unreal's Procedural Content Generation (PCG) framework and created models in Blender.
+I built the multiplayer inventory system and generated the cave environments with Unreal's Procedural Content Generation (PCG) framework.
 
 ![Generated cave tunnels in the Unreal Engine editor, with white spline paths tracing the tunnel layout.](/images/quarry/pcg-cave.png)
