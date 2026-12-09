@@ -3,7 +3,7 @@ title: "Quarry: Multiplayer Game with Perception-Based AI"
 previewImage: /images/quarry/gameplay.png
 previewAlt: First-person Quarry prototype with a handheld stats monitor and a nearby creature
 author: Nathan McMillan
-period: Summer 2026
+period: Summer 2025 – Present
 pubDatetime: 2026-11-26T00:00:00-05:00
 featured: true
 draft: false
