@@ -1,7 +1,7 @@
 ---
 title: Undergraduate Research Assistant — Clemson AutoAI Lab
 author: Nathan McMillan
-period: August 2026 – Present
+period: August 2026 – December 2026
 organizationUrl: https://autoai.us/
 logo: /images/clemson-paw.webp
 pubDatetime: 2026-08-15T00:00:00-04:00 
