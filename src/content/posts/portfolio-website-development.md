@@ -15,11 +15,11 @@ tags:
   - TensorRT
   - YOLO
 description: >-
-  AVI detects engine-bay components and outlines exterior parts. On 58 test photos, engine-bay detection improved from 66.18% to 71.01% box mAP@0.5. Exterior segmentation reached 72.87% mask mAP@0.5 on 269 images. TensorRT ran the engine-bay detector 5.4 times faster than PyTorch in local tests.
+  AVI uses a single desktop RTX 5070 to locate engine-bay components, outline exterior parts, and flag visible damage. The engine-bay detector improved from 66.18% to 71.01% box mAP@0.5 and ran 5.4× faster with TensorRT than with PyTorch. Inspectors can also find unfamiliar parts by typing a name or marking three examples.
 timezone: America/New_York
 ---
 
-As an undergraduate researcher in Clemson University's AutoAI Research Laboratory, I work on a BMW-funded project exploring how computer vision can support automotive inspection. 
+At Clemson University's AutoAI Research Laboratory, I helped build AVI for BMW-funded research into automotive inspection. Factory photos can be confidential, so we trained the inspection models and ran inference on one local desktop with an NVIDIA RTX 5070. Optional assistant features can use Clemson-hosted language model services.
 
 I built AVI with a Rust/Python coordinator, a JavaScript inspection interface, and a C++ DeepStream parser. DeepSeek recommends an inspection workflow and answers questions about saved results. For unfamiliar parts, an inspector can search by name with OWLv2 or mark three examples for DINOv2 to find on another vehicle.
 
@@ -45,7 +45,9 @@ I curated more than 500 engine-bay images. The final YOLO26-S detector used a 70
 
 On the same 58 engine-bay test photos, the final YOLO26-S detector improved from **66.18% to 71.01% mAP@0.5** across eight component classes. This score summarizes how accurately the detector identifies and locates parts. Running inference locally with TensorRT took **2.56 milliseconds per image**, compared with **13.77 milliseconds** with PyTorch.
 
-For exterior parts, RF-DETR-Seg-M reached **72.87% mask mAP@0.5** on 269 test images across 23 part classes.
+**Exterior parts and damage.** RF-DETR-Seg-M outlined 23 exterior part classes and reached **72.87% mask mAP@0.5** on 269 test images. A separate model, RF-DETR-Seg-XL, flagged visible damage. Its OpenVINO export scored **52.93% mask mAP@0.5** on 84 general-damage test images. The poster shows it locating two simulated scratches in separate image crops.
+
+**Finding unfamiliar parts.** Given three marked examples, DINOv2 located the engine cover in **15 of 20 photos**, compared with **4 of 20** when OWLv2 searched by name. A match required the first suggested box to reach an intersection over union of at least 0.50 with the reference box. Both methods met that threshold in 10 of 20 alternator photos.
 
 [![Research poster showing the AVI inspection workflow, labeled vehicle parts, and final evaluation results](/images/avi/research-poster.webp)](/images/avi/research-poster.pdf)
 
