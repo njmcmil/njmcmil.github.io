@@ -11,7 +11,7 @@ description: >-
 timezone: America/New_York
 ---
 
-Fishing Nation was a freelance contract project. I built a playable Unreal Engine 5 prototype where players could fish, steer boats, and trade with one another. I also worked on NPC behavior.
+Fishing Nation was a freelance contract project. I built a playable Unreal Engine 4 prototype where players could fish, steer boats, and trade with one another. I also worked on NPC behavior.
 
 ![A character standing on a wooden walkway in the Fishing Nation village.](/images/fishing-nation/village-character.webp)
 
